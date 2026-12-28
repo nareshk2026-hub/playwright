@@ -14,3 +14,16 @@ test('Calendar Validation', async ({page}) => {
 
 
 })
+
+test('Calendar Validation', async ({page}) => {
+
+    const calendarPage = new CalendarPage(page);
+
+    await calendarPage.open_application()
+
+    
+    
+    await calendarPage.select_date()
+
+
+})
