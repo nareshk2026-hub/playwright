@@ -1,0 +1,83 @@
+
+
+https://git-scm.com/downloads/win?utm_source=chatgpt.com
+
+steps to config commands in vs code
+
+git config --global user.name "Your Name"
+
+git config --global user.email "your-email@gmail.com"
+
+git config --global --list
+
+
+To create git account
+
+https://github.com/?utm_source=chatgpt.com
+
+steps to follow in VS code
+
+1. Open VS Code.
+2. Click the Accounts icon in the bottom-left corner or profile menu.
+3. Select Sign in with GitHub.
+4. Your browser will open.
+5. Authorize Visual Studio Code.
+6. Return to VS Code.
+
+Open your existing Playwright project in VS Code.
+
+in terminal
+
+git init
+
+git status
+
+Connect your local project to GitHub
+Copy your GitHub repository HTTPS URL.
+
+git remote add origin https://github.com/username/Playwright-Automation.git
+
+
+Push your Playwright code to GitHub
+
+git add .
+
+git commit -m "Initial Playwright framework commit"
+
+
+Rename branch to main
+
+git branch -M main
+
+
+Push code to GitHub
+
+git push -u origin main
+
+
+
+
+Git commands for daily usage
+
+Requirement	Git command
+Check status	git status
+Add files	git add .
+Commit	"git commit -m ""message"""
+Push	git push
+Pull	git pull
+View branches	git branch
+Create branch	git checkout -b feature/login
+Switch branch	git checkout main
+View commit history	git log --oneline
+
+
+
+
+
+
+
+naresh.k01012026@gmail.com
+Naresh@20260101
+Tester#0987  #git password
+nareshk2026-hub
+View remote URL	git remote -v
